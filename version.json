@@ -1,1 +1,1 @@
-{"apkUrl":"https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.0.apk","changelog":"首版发布：中国电视直播，央视/卫视/地方频道，播放源每日自动更新，失效自动换源。","sha256":"1cabf6b65204075e9ba185fa6801491bf41ce8e19966b2e3b24f28f8c3588941","versionCode":1,"versionName":"1.0.0"}
+{"apkUrl":"https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.1.apk","changelog":"修复播放源：合并多个公开播放列表，优先国内可达源；新增台湾频道分类（东森、民视、中天、华视等）；补齐广东、河南、湖北、吉林卫视；播放失败显示具体原因。","sha256":"e2abd229855ac71eab4d69cc2309a2e6769acecc2ca3f369e52a40c449a3a4cf","versionCode":2,"versionName":"1.0.1"}
