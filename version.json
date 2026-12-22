@@ -1,1 +1,7 @@
-{"apkUrl":"https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.2.apk","changelog":"修复遥控器焦点：频道列表按右键直达更新按钮，按钮选中高亮；每次启动自动检查更新。含 v1.0.1 全部内容：修复播放源、新增台湾频道。","sha256":"bc3304a3a694d842fdca0e5404809486e1307323e399d524afa4159b2bc9bd1c","versionCode":3,"versionName":"1.0.2"}
+{
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.3.apk",
+  "sha256": "72eb7f9d1e7703fb2d6d7a16f28eecf8d7af4e502ec45984a40c641227b2c35c",
+  "changelog": "借鉴开源项目改善流畅度：卡顿自动换源、源测速优选、码率上限优先流畅、缓冲调优，新增 APTV 源列表"
+}
