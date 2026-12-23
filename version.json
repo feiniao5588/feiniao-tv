@@ -1,7 +1,7 @@
 {
   "versionCode": 4,
   "versionName": "1.0.3",
-  "apkUrl": "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.3.apk",
+  "apkUrl": "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.3.apk",
   "sha256": "72eb7f9d1e7703fb2d6d7a16f28eecf8d7af4e502ec45984a40c641227b2c35c",
   "changelog": "借鉴开源项目改善流畅度：卡顿自动换源、源测速优选、码率上限优先流畅、缓冲调优，新增 APTV 源列表"
 }
