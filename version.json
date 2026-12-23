@@ -1,14 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.6",
-  "apkUrl": "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk",
+  "versionCode": 9,
+  "versionName": "1.0.7",
+  "apkUrl": "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk",
   "apkUrls": [
-    "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk",
-    "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk",
-    "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk",
-    "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk",
-    "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.6.apk"
+    "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk",
+    "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk",
+    "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk",
+    "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk",
+    "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.7.apk"
   ],
-  "sha256": "7c24d03f7a5626e489bd87ed51a52b103b947dff3066c5f00f4ac61881e61779",
-  "changelog": "新界面（深色影院风）：左侧导航栏、左键定位导航、电视台搜索；去掉台湾频道；设置可隐藏不用频道，无法播放频道自动隐藏；定期查找更新可用源；加载画面换信号波纹动画，不再转圈"
+  "sha256": "010911eeff36e50fa985363b47201f9e2e766ed6e6b713187e3ab7e1cfaf0a0f",
+  "changelog": "加载画面换电视雪花；新增观看历史（播放满5分钟才记录）；无信号提示；有新版本自动提示更新"
 }
