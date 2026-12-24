@@ -1,0 +1,17 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/douyin-tv-v1.0.1.apk",
+  "apkUrls": [
+    "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/douyin-tv-v1.0.1.apk",
+    "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/douyin-tv-v1.0.1.apk",
+    "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/douyin-tv-v1.0.1.apk",
+    "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/douyin-tv-v1.0.1.apk",
+    "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/douyin-tv-v1.0.1.apk",
+    "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/douyin-tv-v1.0.1.apk",
+    "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/douyin-tv-v1.0.1.apk"
+  ],
+  "sha256": "46d1b3a00c3bfa40b5d065fcb9210a8d4d5891eda773f0ea7bf4ac2a0ff31d20",
+  "size": 482903,
+  "changelog": "播放时全屏看视频，不再显示左侧栏；播完自动下一个（设置可关）；不登录也能播放，登录可选；设置里可检查更新。"
+}
