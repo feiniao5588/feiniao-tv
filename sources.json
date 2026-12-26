@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "comment": "中国电视直播动态源清单：应用启动/每6小时拉取本文件，按 lists 查询公开央视/卫视直播源列表。新增列表往 lists 里加一项即可，电视不用升级应用。kind: cn=iptv-org中国列表, supplement=补充列表(只取央视/卫视), guovin=只取央视/卫视组。repoPath 形如 owner/repo@branch/path，应用自动拼 ghproxy/jsDelivr 等镜像；也可用 urls 给直达地址数组。",
+  "lists": [
+    {"id": "cn", "name": "iptv-org 中国列表", "repoPath": "iptv-org/iptv@master/streams/cn.m3u", "kind": "cn", "minEntries": 50},
+    {"id": "fanmingming", "name": "fanmingming IPv6", "repoPath": "fanmingming/live@main/tv/m3u/ipv6.m3u", "kind": "supplement", "minEntries": 20},
+    {"id": "fanmingming-itv", "name": "fanmingming itv 移动域名源", "repoPath": "fanmingming/live@main/tv/m3u/itv.m3u", "kind": "supplement", "minEntries": 50},
+    {"id": "vbsky", "name": "vbskycn IPv4", "repoPath": "vbskycn/iptv@master/tv/iptv4.m3u", "kind": "supplement", "minEntries": 50},
+    {"id": "guovin", "name": "Guovin 合并版", "repoPath": "Guovin/iptv-api@gd/output/result.m3u", "kind": "guovin", "minEntries": 100},
+    {"id": "guovin-ipv4", "name": "Guovin IPv4 分册", "repoPath": "Guovin/iptv-api@gd/output/ipv4/result.m3u", "kind": "guovin", "minEntries": 100},
+    {"id": "guovin-ipv6", "name": "Guovin IPv6 分册", "repoPath": "Guovin/iptv-api@gd/output/ipv6/result.m3u", "kind": "guovin", "minEntries": 100},
+    {"id": "aptv", "name": "APTV 测试源", "repoPath": "Kimentanm/aptv@master/m3u/iptv.m3u", "kind": "supplement", "minEntries": 50},
+    {"id": "bestfan", "name": "best-fan 每日检测列表", "repoPath": "best-fan/iptv-sources@master/cn_all.m3u8", "kind": "supplement", "minEntries": 100},
+    {"id": "dailyiptv", "name": "DailyIPTV 每日验证列表", "repoPath": "mymsnn/DailyIPTV@main/outputs/full_validated.m3u", "kind": "supplement", "minEntries": 30},
+    {"id": "dailyiptv-ipv6", "name": "DailyIPTV IPv6 列表", "repoPath": "mymsnn/DailyIPTV@main/outputs/ipv6.m3u", "kind": "supplement", "minEntries": 30},
+    {"id": "zzgpy1-itv", "name": "zzgpy1 ITV IPv4 列表", "repoPath": "zzgpy1/ITV@main/output/tv_ipv4.m3u", "kind": "supplement", "minEntries": 30},
+    {"id": "burningc4", "name": "BurningC4 央视卫视列表", "repoPath": "BurningC4/Chinese-IPTV@master/TV-IPV4.m3u", "kind": "supplement", "minEntries": 30}
+  ]
+}
