@@ -103,6 +103,31 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk"
       ]
+    },
+    {
+      "id": "feiniao-lock",
+      "name": "一键锁屏",
+      "packageName": "com.feiniao.lock",
+      "description": "点桌面图标立即锁屏，没有界面。第一次使用需激活一次设备管理器（只给锁屏权限）。",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "sizeBytes": 33475,
+      "sha256": "4efdef9bbf1df4497557f484e66384ccec5747b455da5660bf09a11125ab7718",
+      "changelog": "首版：点图标立即锁屏。",
+      "iconText": "锁屏",
+      "color": "#FF7A1A",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-lock-v1.0.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-lock-v1.0.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.0.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.0.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.0.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.0.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.0.0.apk"
+      ]
     }
   ]
 }
