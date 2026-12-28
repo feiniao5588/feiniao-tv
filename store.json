@@ -186,6 +186,34 @@
       ],
       "category": "游戏",
       "requirements": "安卓 5.0 以上 · 手机触屏操作 · 无需联网"
+    },
+    {
+      "id": "usque",
+      "name": "Usque",
+      "packageName": "io.github.georgexie2333.usque",
+      "description": "Cloudflare WARP 客户端，可选链式出口与分流。来源 GitHub GeorgeXie2333/usque-app 官方发布版，未改动官方签名。",
+      "versionCode": 34002,
+      "versionName": "0.4.1",
+      "sizeBytes": 20920788,
+      "sha256": "0fc8ce30189658f0d28b472530f69fe9d646d510a11ef456f1bec4131c315d7c",
+      "changelog": "首次上架：官方 v0.4.1 arm64 版。",
+      "iconText": "WARP",
+      "color": "#F48120",
+      "platforms": [
+        "phone",
+        "tv"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/usque-v0.4.1-android-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/usque-v0.4.1-android-arm64-v8a.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 8.0 以上 · arm64 · 手机/电视均可装 · 首次使用需允许VPN连接"
     }
   ]
 }
