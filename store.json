@@ -165,24 +165,24 @@
       "name": "俄罗斯方块",
       "packageName": "com.feiniao.tetris",
       "description": "经典街机风俄罗斯方块：10x20棋盘、幽灵落点、下一个预览，触屏按钮加滑动手势，消行升级加速，最高分本地保存。无广告、无需联网。",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "sizeBytes": 41323,
-      "sha256": "2b3f9dcb360614481f036829fb224611d27a3c8cd3a838bf15e199ea35331ec5",
-      "changelog": "首版：经典街机外观，左移/右移/旋转/速降按钮，滑动移动、点按旋转、下滑速降，暂停与音效开关。",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "sizeBytes": 42247,
+      "sha256": "7645994205991de13dcd66fd77362929e2c5462554b488bed684f24e1db4c542",
+      "changelog": "旋转按钮移到最右边，新增速度档位选择（慢速/标准/快速/极速）。",
       "iconText": "方块",
       "color": "#D500F9",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk"
       ],
       "category": "游戏",
       "requirements": "安卓 5.0 以上 · 手机触屏操作 · 无需联网"
