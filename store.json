@@ -7,24 +7,24 @@
       "name": "飞鸟应用商店TV",
       "packageName": "com.feiniao.store",
       "description": "电视版商店：安装、更新、打开电视应用，商店自己也能更新。",
-      "versionCode": 3,
-      "versionName": "1.1.1",
-      "sizeBytes": 537639,
-      "sha256": "f76223c735b1bb0c6d7f14ab0fe4d556c5c9ceb1016e4e57d84e8180380ed732",
-      "changelog": "修复小应用（如一键锁屏）被误判下载失败的问题。",
+      "versionCode": 4,
+      "versionName": "1.1.2",
+      "sizeBytes": 539035,
+      "sha256": "775a4b6acdb973d65b928d1083ef204f4e0d36db0741f725bf915d910edaab31",
+      "changelog": "修复小应用被误判下载失败；设置里新增「安装后自动删除下载文件」（默认开启）。",
       "iconText": "商店",
       "color": "#E85D2A",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.1.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.1.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.2.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.2.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk"
       ]
     },
     "phone": {
@@ -32,24 +32,24 @@
       "name": "飞鸟应用商店",
       "packageName": "com.feiniao.store.phone",
       "description": "手机版商店：安装、更新、打开手机应用，商店自己也能更新。",
-      "versionCode": 3,
-      "versionName": "1.1.1",
-      "sizeBytes": 537640,
-      "sha256": "391a1539b19affd1b06f0b2f123e558acee0d891ae3ae3b80643bb8a946e7136",
-      "changelog": "修复小应用（如一键锁屏）被误判下载失败的问题。",
+      "versionCode": 4,
+      "versionName": "1.1.2",
+      "sizeBytes": 539033,
+      "sha256": "94407bd7a5bb6a504e0daa3b4130905bfb3282d28f8f7d28eb84b5ace74ea204",
+      "changelog": "修复小应用被误判下载失败；设置里新增「安装后自动删除下载文件」（默认开启）。",
       "iconText": "商店",
       "color": "#0E9F8A",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.1.1.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.1.1.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.1.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.1.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.1.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.1.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.1.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.1.2.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.1.2.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.2.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.2.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.2.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.2.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.1.2.apk"
       ]
     }
   },
@@ -58,24 +58,24 @@
     "name": "飞鸟应用商店TV",
     "packageName": "com.feiniao.store",
     "description": "电视版商店：安装、更新、打开电视应用，商店自己也能更新。",
-    "versionCode": 3,
-    "versionName": "1.1.1",
-    "sizeBytes": 537639,
-    "sha256": "f76223c735b1bb0c6d7f14ab0fe4d556c5c9ceb1016e4e57d84e8180380ed732",
-    "changelog": "修复小应用（如一键锁屏）被误判下载失败的问题。",
+    "versionCode": 4,
+    "versionName": "1.1.2",
+    "sizeBytes": 539035,
+    "sha256": "775a4b6acdb973d65b928d1083ef204f4e0d36db0741f725bf915d910edaab31",
+    "changelog": "修复小应用被误判下载失败；设置里新增「安装后自动删除下载文件」（默认开启）。",
     "iconText": "商店",
     "color": "#E85D2A",
     "platforms": [
       "tv"
     ],
     "apkUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.1.apk",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.1.apk",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.1.apk"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.2.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.1.2.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.1.2.apk"
     ]
   },
   "apps": [
