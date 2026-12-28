@@ -7,24 +7,24 @@
       "name": "飞鸟应用商店TV",
       "packageName": "com.feiniao.store",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 9,
-      "versionName": "1.4.0",
+      "versionCode": 10,
+      "versionName": "1.5.0",
       "sizeBytes": 549594,
       "sha256": "215cce72d455c2f8889a18ca8a50b066dbafde400c7c8c56aee53a5909aee7f2",
-      "changelog": "手机版仿谷歌商店新版面，更新显示进度，应用详情页。",
+      "changelog": "更新可暂停/取消，支持断点续传，可查看下载文件位置。",
       "iconText": "商店",
       "color": "#E85D2A",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.4.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.4.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 电视遥控器操作"
@@ -34,24 +34,24 @@
       "name": "飞鸟应用商店",
       "packageName": "com.feiniao.store.phone",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 9,
-      "versionName": "1.4.0",
+      "versionCode": 10,
+      "versionName": "1.5.0",
       "sizeBytes": 549595,
       "sha256": "b670fed4dc6c6bdaae28a10670306f6f70a4393e64442ff516a079b409ac2739",
-      "changelog": "手机版仿谷歌商店新版面，更新显示进度，应用详情页。",
+      "changelog": "更新可暂停/取消，支持断点续传，可查看下载文件位置。",
       "iconText": "商店",
       "color": "#0E9F8A",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.4.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.4.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.4.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.4.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.4.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.4.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.4.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.5.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.5.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.0.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 手机触屏操作"
@@ -62,24 +62,24 @@
     "name": "飞鸟应用商店TV",
     "packageName": "com.feiniao.store",
     "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-    "versionCode": 9,
-    "versionName": "1.4.0",
+    "versionCode": 10,
+    "versionName": "1.5.0",
     "sizeBytes": 549594,
     "sha256": "215cce72d455c2f8889a18ca8a50b066dbafde400c7c8c56aee53a5909aee7f2",
-    "changelog": "手机版仿谷歌商店新版面，更新显示进度，应用详情页。",
+    "changelog": "更新可暂停/取消，支持断点续传，可查看下载文件位置。",
     "iconText": "商店",
     "color": "#E85D2A",
     "platforms": [
       "tv"
     ],
     "apkUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.4.0.apk",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.4.0.apk",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.4.0.apk"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.0.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.0.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.0.apk"
     ],
     "category": "系统",
     "requirements": "安卓 5.0 以上 · 电视遥控器操作"
@@ -159,6 +159,33 @@
       "partBase": "Chrome-160.0.8195.60-arm64.apk.part",
       "apkUrls": [],
       "requirements": "安卓 10 以上 · arm64 手机 · 约 280MB 空间（下载约280MB，建议WiFi）"
+    },
+    {
+      "id": "feiniao-tetris",
+      "name": "俄罗斯方块",
+      "packageName": "com.feiniao.tetris",
+      "description": "经典街机风俄罗斯方块：10x20棋盘、幽灵落点、下一个预览，触屏按钮加滑动手势，消行升级加速，最高分本地保存。无广告、无需联网。",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "sizeBytes": 41323,
+      "sha256": "2b3f9dcb360614481f036829fb224611d27a3c8cd3a838bf15e199ea35331ec5",
+      "changelog": "首版：经典街机外观，左移/右移/旋转/速降按钮，滑动移动、点按旋转、下滑速降，暂停与音效开关。",
+      "iconText": "方块",
+      "color": "#D500F9",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.0.apk"
+      ],
+      "category": "游戏",
+      "requirements": "安卓 5.0 以上 · 手机触屏操作 · 无需联网"
     }
   ]
 }
