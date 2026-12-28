@@ -6,80 +6,83 @@
       "id": "feiniao-store-tv",
       "name": "飞鸟应用商店TV",
       "packageName": "com.feiniao.store",
-      "description": "电视版商店：安装、更新、打开电视应用，商店自己也能更新。",
-      "versionCode": 7,
-      "versionName": "1.2.2",
-      "sizeBytes": 544023,
-      "sha256": "c4ac1d742d6f3fb9b96569fb57f3bccfd1287b3e84722bd22b1e5506678abe89",
-      "changelog": "目录改多线路取最新，修复误报文件大小不对、刷不到新版。",
+      "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+      "versionCode": 8,
+      "versionName": "1.3.0",
+      "sizeBytes": 547397,
+      "sha256": "fb8eedc7e949562c13ffc1d9e4005a65c16899cbe81e5cbaa31528024b2c9de4",
+      "changelog": "手机版商店加入 Chrome 浏览器；点应用可看介绍、版本和安装要求。",
       "iconText": "商店",
       "color": "#E85D2A",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.2.2.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.2.2.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.3.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.3.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk"
       ],
-      "category": "系统"
+      "category": "系统",
+      "requirements": "安卓 5.0 以上 · 电视遥控器操作"
     },
     "phone": {
       "id": "feiniao-store-phone",
       "name": "飞鸟应用商店",
       "packageName": "com.feiniao.store.phone",
-      "description": "手机版商店：安装、更新、打开手机应用，商店自己也能更新。",
-      "versionCode": 7,
-      "versionName": "1.2.2",
-      "sizeBytes": 544026,
-      "sha256": "1ac503cde80d8ffd7b8d3ead3fc59c3e45f9d2d380c6052a309700412b843e4f",
-      "changelog": "目录改多线路取最新，修复误报文件大小不对、刷不到新版。",
+      "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+      "versionCode": 8,
+      "versionName": "1.3.0",
+      "sizeBytes": 547397,
+      "sha256": "9a41dd5f68f3b184026880baa3dd201276526cef7ea3d44cd5f30eb29b001959",
+      "changelog": "手机版商店加入 Chrome 浏览器；点应用可看介绍、版本和安装要求。",
       "iconText": "商店",
       "color": "#0E9F8A",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.2.2.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.2.2.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.2.2.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.2.2.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.2.2.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.2.2.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.2.2.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.3.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.3.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.3.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.3.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.3.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.3.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.3.0.apk"
       ],
-      "category": "系统"
+      "category": "系统",
+      "requirements": "安卓 5.0 以上 · 手机触屏操作"
     }
   },
   "store": {
     "id": "feiniao-store-tv",
     "name": "飞鸟应用商店TV",
     "packageName": "com.feiniao.store",
-    "description": "电视版商店：安装、更新、打开电视应用，商店自己也能更新。",
-    "versionCode": 7,
-    "versionName": "1.2.2",
-    "sizeBytes": 544023,
-    "sha256": "c4ac1d742d6f3fb9b96569fb57f3bccfd1287b3e84722bd22b1e5506678abe89",
-    "changelog": "目录改多线路取最新，修复误报文件大小不对、刷不到新版。",
+    "description": "飞鸟自用应用商店，可安装、更新、打开应用",
+    "versionCode": 8,
+    "versionName": "1.3.0",
+    "sizeBytes": 547397,
+    "sha256": "fb8eedc7e949562c13ffc1d9e4005a65c16899cbe81e5cbaa31528024b2c9de4",
+    "changelog": "手机版商店加入 Chrome 浏览器；点应用可看介绍、版本和安装要求。",
     "iconText": "商店",
     "color": "#E85D2A",
     "platforms": [
       "tv"
     ],
     "apkUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.2.2.apk",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.2.2.apk",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.2.2.apk"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.3.0.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.3.0.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.3.0.apk"
     ],
-    "category": "系统"
+    "category": "系统",
+    "requirements": "安卓 5.0 以上 · 电视遥控器操作"
   },
   "apps": [
     {
@@ -106,7 +109,8 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk"
       ],
-      "category": "影音"
+      "category": "影音",
+      "requirements": "安卓电视 · 遥控器操作 · 需联网看直播"
     },
     {
       "id": "feiniao-lock",
@@ -132,7 +136,29 @@
         "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk",
         "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk"
       ],
-      "category": "工具"
+      "category": "工具",
+      "requirements": "安卓 4.0 以上 · 首次需激活设备管理器或无障碍"
+    },
+    {
+      "id": "chrome",
+      "name": "Chrome 浏览器",
+      "packageName": "com.android.chrome",
+      "description": "谷歌 Chrome 浏览器，arm64 单个安装包，安卓10以上",
+      "versionCode": 819506004,
+      "versionName": "160.0.8195.60",
+      "sizeBytes": 293564712,
+      "sha256": "684a9ca5bd758cb0bbd32c605f7ec94b23358e9e47b343d2f6dda77af4f05995",
+      "changelog": "Chrome 160.0.8195.60 arm64，下载时自动拼回完整安装包。",
+      "iconText": "Chrome",
+      "color": "#4285F4",
+      "category": "工具",
+      "platforms": [
+        "phone"
+      ],
+      "partCount": 14,
+      "partBase": "Chrome-160.0.8195.60-arm64.apk.part",
+      "apkUrls": [],
+      "requirements": "安卓 10 以上 · arm64 手机 · 约 280MB 空间（下载约280MB，建议WiFi）"
     }
   ]
 }
