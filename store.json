@@ -1,0 +1,50 @@
+{
+  "apps": [
+    {
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk"
+      ],
+      "changelog": "后台自动检测播放源，只显示能播放的频道；音量增强；源列表可查询扩展。",
+      "color": "#1F6FEB",
+      "description": "央视+卫视直播，遥控器操作；后台检测播放源，只显示能播放的频道，播放源可查询增加。",
+      "iconText": "电视",
+      "id": "feiniao-tv",
+      "name": "中国电视直播",
+      "packageName": "com.feiniao.tv",
+      "sha256": "f9c15fbebfc2f03d49f230b1c06ca1dbd2c41f93753be83749a7619cede71843",
+      "sizeBytes": 3927556,
+      "versionCode": 10,
+      "versionName": "1.0.9"
+    }
+  ],
+  "comment": "飞鸟应用商店目录：往 apps 里加一项，新应用自动出现在商店里，不用升级商店。versionCode 必须与 APK 一致，不要写高。apkUrls 多线路兜底，sha256 为 APK 文件校验值。",
+  "store": {
+    "apkUrls": [
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-v1.0.0.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-v1.0.0.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-v1.0.0.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-v1.0.0.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-v1.0.0.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-v1.0.0.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-v1.0.0.apk"
+    ],
+    "changelog": "首版：放入中国电视直播，可检测已装版本并更新；新应用加进云端目录自动出现。",
+    "color": "#E85D2A",
+    "description": "飞鸟自己的应用商店：安装、更新、打开我做的应用，商店自己也能更新。",
+    "iconText": "商店",
+    "id": "feiniao-store",
+    "name": "飞鸟应用商店",
+    "packageName": "com.feiniao.store",
+    "sha256": "822ec044aeff73f0cdf283cf9ae090de3fc5e3f45bf1b7e7dd7ba1b7f7f369d2",
+    "sizeBytes": 492928,
+    "versionCode": 1,
+    "versionName": "1.0.0"
+  },
+  "version": 1
+}
