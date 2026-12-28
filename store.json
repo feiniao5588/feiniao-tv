@@ -211,6 +211,30 @@
       ],
       "category": "工具",
       "requirements": "安卓 8.0 以上 · arm64 · 手机/电视均可装 · 首次使用需允许VPN连接"
+    },
+    {
+      "id": "v2rayng",
+      "name": "v2rayNG",
+      "packageName": "com.v2ray.ang",
+      "description": "V2Ray/Xray 安卓客户端，支持 VMess/VLESS/Trojan/Shadowsocks 等协议。来源 GitHub 2dust/v2rayNG。",
+      "versionCode": 4000755,
+      "versionName": "2.3.15",
+      "sizeBytes": 32462468,
+      "sha256": "ec53590f042ebb3998169506164ca72eeb84de938d6ed8e888d3b10031f548e3",
+      "changelog": "首次上架：官方 2.3.15 arm64 版，下载直连上游仓库。",
+      "iconText": "V2",
+      "color": "#1565C0",
+      "platforms": [
+        "phone"
+      ],
+      "apkUrls": [
+        "https://ghproxy.net/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://ghfast.top/https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+        "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk"
+      ],
+      "category": "工具",
+      "requirements": "安卓 7.0 以上 · arm64 · 手机触屏操作 · 首次使用需允许VPN连接"
     }
   ]
 }
