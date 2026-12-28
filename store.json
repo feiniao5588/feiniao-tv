@@ -7,35 +7,35 @@
       "name": "飞鸟应用商店TV",
       "packageName": "com.feiniao.store",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 12,
-      "versionName": "1.5.2",
-      "sizeBytes": 561343,
-      "sha256": "71f9d76cc0bdf17293808eac8f5c36db3a3b21b639c83c631dca5d02857deb6a",
-      "changelog": "应用缩略图改用各应用真实图标，分类由目录动态生成；以后换图标/改分类只更新目录，无需升级商店；点刷新按钮有颜色变化。",
+      "versionCode": 13,
+      "versionName": "1.5.3",
+      "sizeBytes": 561287,
+      "sha256": "c54f0f89340839ba38cbca1f1b7c986c705bb326a55ad41128c78855a2960f6e",
+      "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
       "iconText": "商店",
       "color": "#E85D2A",
       "platforms": [
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.2.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.2.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 电视遥控器操作",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-tv.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-tv.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png"
       ]
     },
     "phone": {
@@ -43,35 +43,35 @@
       "name": "飞鸟应用商店",
       "packageName": "com.feiniao.store.phone",
       "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-      "versionCode": 12,
-      "versionName": "1.5.2",
-      "sizeBytes": 561341,
-      "sha256": "1e9efb644898692416fa30428a886ead35683d17a92de95cf8cfd6b237c1141b",
-      "changelog": "应用缩略图改用各应用真实图标，分类由目录动态生成；以后换图标/改分类只更新目录，无需升级商店；点刷新按钮有颜色变化。",
+      "versionCode": 13,
+      "versionName": "1.5.3",
+      "sizeBytes": 561283,
+      "sha256": "e95779dc8f4fcdcdafb0953aefc28b6959a5b32c611511f9021a249fc53165f8",
+      "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
       "iconText": "商店",
       "color": "#0E9F8A",
       "platforms": [
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.5.2.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-phone-v1.5.2.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.2.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.2.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.2.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.2.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-phone-v1.5.2.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.5.3.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-phone-v1.5.3.apk"
       ],
       "category": "系统",
       "requirements": "安卓 5.0 以上 · 手机触屏操作",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-phone.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-phone.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/store-phone.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/store-phone.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/store-phone.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-phone.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-phone.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-phone.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-phone.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-phone.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-phone.png"
       ]
     }
   },
@@ -80,35 +80,35 @@
     "name": "飞鸟应用商店TV",
     "packageName": "com.feiniao.store",
     "description": "飞鸟自用应用商店，可安装、更新、打开应用",
-    "versionCode": 12,
-    "versionName": "1.5.2",
-    "sizeBytes": 561343,
-    "sha256": "71f9d76cc0bdf17293808eac8f5c36db3a3b21b639c83c631dca5d02857deb6a",
-    "changelog": "应用缩略图改用各应用真实图标，分类由目录动态生成；以后换图标/改分类只更新目录，无需升级商店；点刷新按钮有颜色变化。",
+    "versionCode": 13,
+    "versionName": "1.5.3",
+    "sizeBytes": 561287,
+    "sha256": "c54f0f89340839ba38cbca1f1b7c986c705bb326a55ad41128c78855a2960f6e",
+    "changelog": "商店迁到新仓库 feiniao5588/feiniao-store，目录与下载改走新仓库。",
     "iconText": "商店",
     "color": "#E85D2A",
     "platforms": [
       "tv"
     ],
     "apkUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.2.apk",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-store-tv-v1.5.2.apk",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-store-tv-v1.5.2.apk"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-store-tv-v1.5.3.apk"
     ],
     "category": "系统",
     "requirements": "安卓 5.0 以上 · 电视遥控器操作",
     "iconUrls": [
-      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-tv.png",
-      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/store-tv.png",
-      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png",
-      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/store-tv.png"
+      "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+      "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/store-tv.png",
+      "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png",
+      "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/store-tv.png"
     ]
   },
   "apps": [
@@ -128,24 +128,24 @@
         "tv"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tv-v1.0.9.apk"
       ],
       "category": "影音",
       "requirements": "安卓电视 · 遥控器操作 · 需联网看直播",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-tv.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-tv.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tv.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tv.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tv.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tv.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tv.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tv.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tv.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tv.png"
       ]
     },
     {
@@ -164,24 +164,24 @@
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-lock-v1.1.0.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-lock-v1.1.0.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-lock-v1.1.0.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-lock-v1.1.0.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-lock-v1.1.0.apk"
       ],
       "category": "工具",
       "requirements": "安卓 4.0 以上 · 首次需激活设备管理器或无障碍",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-lock.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-lock.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-lock.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/feiniao-lock.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-lock.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-lock.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-lock.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-lock.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-lock.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-lock.png"
       ]
     },
     {
@@ -205,13 +205,13 @@
       "apkUrls": [],
       "requirements": "安卓 10 以上 · arm64 手机 · 约 280MB 空间（下载约280MB，建议WiFi）",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/chrome.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/chrome.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/chrome.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/chrome.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/chrome.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/chrome.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/chrome.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/chrome.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/chrome.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/chrome.png"
       ]
     },
     {
@@ -230,24 +230,24 @@
         "phone"
       ],
       "apkUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.1.apk",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tetris-v1.0.1.apk",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tetris-v1.0.1.apk"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/feiniao-tetris-v1.0.1.apk"
       ],
       "category": "游戏",
       "requirements": "安卓 5.0 以上 · 手机触屏操作 · 无需联网",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-tetris.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/feiniao-tetris.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tetris.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tetris.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tetris.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tetris.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/feiniao-tetris.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tetris.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/feiniao-tetris.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/feiniao-tetris.png"
       ]
     },
     {
@@ -275,13 +275,13 @@
       "category": "工具",
       "requirements": "安卓 8.0 以上 · arm64 · 手机/电视均可装 · 首次使用需允许VPN连接",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/usque.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/usque.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/usque.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/usque.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/usque.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/usque.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/usque.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/usque.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/usque.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/usque.png"
       ]
     },
     {
@@ -308,13 +308,43 @@
       "category": "工具",
       "requirements": "安卓 7.0 以上 · arm64 · 手机触屏操作 · 首次使用需允许VPN连接",
       "iconUrls": [
-        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/v2rayng.png",
-        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/icons/v2rayng.png",
-        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/icons/v2rayng.png",
-        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/icons/v2rayng.png",
-        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/icons/v2rayng.png",
-        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/v2rayng.png",
-        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/icons/v2rayng.png"
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/v2rayng.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/v2rayng.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/v2rayng.png"
+      ]
+    },
+    {
+      "id": "gboard",
+      "name": "谷歌输入法",
+      "packageName": "com.google.android.inputmethod.latin",
+      "description": "谷歌 Gboard 输入法，支持拼音、语音输入、滑行输入，arm64 单个安装包。",
+      "versionCode": 176125094,
+      "versionName": "18.8.4.1022711984",
+      "sizeBytes": 80171144,
+      "sha256": "0c2da69d8ec8bbbd6ac765f1946048eaa74184ffa1993d4eea62dc1bfcb6af8c",
+      "changelog": "新增谷歌输入法 18.8.4，下载时自动拼回完整安装包。",
+      "iconText": "Gboard",
+      "color": "#4285F4",
+      "category": "工具",
+      "platforms": [
+        "phone"
+      ],
+      "partCount": 4,
+      "partBase": "Gboard-18.8.4.1022711984-arm64.apk.part",
+      "apkUrls": [],
+      "requirements": "安卓 8.0 以上 · arm64 手机 · 约 77MB（建议WiFi）· 安装后需在系统设置里启用并切换为默认输入法",
+      "iconUrls": [
+        "https://ghproxy.net/https://github.com/feiniao5588/feiniao-store/raw/main/icons/gboard.png",
+        "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-store/raw/main/icons/gboard.png",
+        "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png",
+        "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-store@main/icons/gboard.png"
       ]
     }
   ]
