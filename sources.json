@@ -14,6 +14,10 @@
     {"id": "dailyiptv", "name": "DailyIPTV 每日验证列表", "repoPath": "mymsnn/DailyIPTV@main/outputs/full_validated.m3u", "kind": "supplement", "minEntries": 30},
     {"id": "dailyiptv-ipv6", "name": "DailyIPTV IPv6 列表", "repoPath": "mymsnn/DailyIPTV@main/outputs/ipv6.m3u", "kind": "supplement", "minEntries": 30},
     {"id": "zzgpy1-itv", "name": "zzgpy1 ITV IPv4 列表", "repoPath": "zzgpy1/ITV@main/output/tv_ipv4.m3u", "kind": "supplement", "minEntries": 30},
-    {"id": "burningc4", "name": "BurningC4 央视卫视列表", "repoPath": "BurningC4/Chinese-IPTV@master/TV-IPV4.m3u", "kind": "supplement", "minEntries": 30}
+    {"id": "burningc4", "name": "BurningC4 央视卫视列表", "repoPath": "BurningC4/Chinese-IPTV@master/TV-IPV4.m3u", "kind": "supplement", "minEntries": 30},
+    {"id": "amygotv", "name": "amygoTV 每日实测央视卫视", "repoPath": "amygoTV/MyTV@master/TVLives_v2.m3u", "kind": "supplement", "minEntries": 50},
+    {"id": "walke", "name": "walke2019 每日测速央视卫视", "repoPath": "walke2019/MYIPTV@main/output/result.m3u", "kind": "guovin", "minEntries": 500},
+    {"id": "suxuang-ipv4", "name": "suxuang myIPTV IPv4", "repoPath": "suxuang/myIPTV@main/ipv4.m3u", "kind": "guovin", "minEntries": 100},
+    {"id": "lilei", "name": "lilei6900s 每日重建列表", "repoPath": "lilei6900s/iptv@main/iptv.m3u", "kind": "supplement", "minEntries": 100}
   ]
 }
