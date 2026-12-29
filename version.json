@@ -1,16 +1,16 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "apkUrl": "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk",
   "apkUrls": [
-    "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
-    "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.0.9.apk",
-    "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-    "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-    "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-    "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk",
-    "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.0.9.apk"
+    "https://ghproxy.net/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.1.0.apk",
+    "https://gh-proxy.com/https://github.com/feiniao5588/feiniao-tv/raw/main/feiniao-tv-v1.1.0.apk",
+    "https://cdn.jsdmirror.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk",
+    "https://cdn.jsdmirror.com/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk",
+    "https://jsd.onmicrosoft.cn/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk",
+    "https://fastly.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk",
+    "https://cdn.jsdelivr.net/gh/feiniao5588/feiniao-tv@main/feiniao-tv-v1.1.0.apk"
   ],
-  "sha256": "f9c15fbebfc2f03d49f230b1c06ca1dbd2c41f93753be83749a7619cede71843",
-  "changelog": "后台自动检测播放源，只显示能播放的频道；音量增强；源列表可查询扩展"
+  "sha256": "0c3d8b4884be6df2d3f658693ba6c304b35ed12f8a902e0c325f37424deca9c0",
+  "changelog": "新增港澳台分类：凤凰、翡翠、东森、三立、澳视等港澳台频道加入，后台检测只显示能播的"
 }
